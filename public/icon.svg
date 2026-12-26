@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="96" fill="#0F6270"/>
+  <rect x="44" y="44" width="424" height="424" rx="72" fill="#0B4B56" fill-opacity="0.35"/>
+  <!-- Minimalist clinical pulse + bar chart mark -->
+  <g fill="#FFFFFF">
+    <rect x="132" y="290" width="46" height="106" rx="10" fill-opacity="0.88"/>
+    <rect x="206" y="232" width="46" height="164" rx="10" fill-opacity="0.94"/>
+    <rect x="280" y="176" width="46" height="220" rx="10"/>
+    <rect x="354" y="128" width="46" height="268" rx="10" fill="#7DD3DC"/>
+  </g>
+  <path d="M106 244h56l28-64 38 112 34-80 28 32h116" fill="none" stroke="#FFFFFF" stroke-width="18" stroke-linecap="round" stroke-linejoin="round" opacity="0.28"/>
+  <circle cx="144" cy="144" r="24" fill="#7DD3DC"/>
+  <path d="M144 130v28M130 144h28" stroke="#0B4B56" stroke-width="8" stroke-linecap="round"/>
+</svg>

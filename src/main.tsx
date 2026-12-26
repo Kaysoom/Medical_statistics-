@@ -1,0 +1,14 @@
+import { createRoot } from 'react-dom/client';
+import { registerSW } from 'virtual:pwa-register';
+import App from './App.tsx';
+import './index.css';
+
+// Register service worker for full offline capability after initial load
+registerSW({
+  immediate: true,
+  onRegisterError(err) {
+    console.warn('Service worker registration skipped:', err);
+  },
+});
+
+createRoot(document.getElementById('root')!).render(<App />);

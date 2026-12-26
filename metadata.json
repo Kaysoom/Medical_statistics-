@@ -1,0 +1,6 @@
+{
+  "name": "أسئلة عملي الإحصاء الطبي",
+  "description": "بنك أسئلة تفاعلي لطلاب الطب يضم أسئلة الملحقين الأول والثاني مع الشروحات والملاحظات ودليل حل مسائل الوبائيات ويعمل دون اتصال.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
